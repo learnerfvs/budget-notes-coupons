@@ -7,7 +7,7 @@
       "percentOff": 0,
       "basePriceCaption": null
     },
-    "budgetnotes_pro_50": {
+    "budgetnotes_pro__50": {
       "percentOff": 50
     }
   },
@@ -15,7 +15,7 @@
     {
       "code": "CHRISTMAS",
       "label": "50% off",
-      "productId": "budgetnotes_pro_50",
+      "productId": "budgetnotes_pro__50",
       "validFrom": "2026-12-01T00:00:00Z",
       "validUntil": "2027-01-07T00:00:00Z"
     }

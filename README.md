@@ -18,7 +18,7 @@ The app ships the same file bundled as an offline fallback and refreshes from th
 
 | Code | Product ID | Offer window (UTC) |
 |---|---|---|
-| `CHRISTMAS` | `budgetnotes_pro_50` | 2026-12-01 00:00:00 through 2027-01-06 23:59:59 (`validUntil` = `2027-01-07T00:00:00Z`) |
+| `CHRISTMAS` | `budgetnotes_pro__50` | 2026-12-01 00:00:00 through 2027-01-06 23:59:59 (`validUntil` = `2027-01-07T00:00:00Z`) |
 
 Base product: `budgetnotes_pro_lifetime`.
 
