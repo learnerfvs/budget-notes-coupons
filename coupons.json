@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-27T12:00:00Z",
+  "defaultProductId": "budgetnotes_pro_lifetime",
+  "products": {
+    "budgetnotes_pro_lifetime": {
+      "percentOff": 0,
+      "basePriceCaption": null
+    },
+    "budgetnotes_pro_50": {
+      "percentOff": 50
+    }
+  },
+  "coupons": [
+    {
+      "code": "CHRISTMAS",
+      "label": "50% off",
+      "productId": "budgetnotes_pro_50",
+      "validFrom": "2026-12-01T00:00:00Z",
+      "validUntil": "2027-01-07T00:00:00Z"
+    }
+  ]
+}
